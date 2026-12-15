@@ -2,34 +2,41 @@
   <img src="./assets/irfan-orbit-banner.jpg" alt="A luminous chrome ribbon crossing an ink-dark, starry sky." width="100%" />
 </p>
 
-<h1 align="center">hey, i'm irfan ✦</h1>
-
-<p align="center"><em>curious by default. building because i can.</em></p>
-
-<table>
+<table width="100%">
   <tr>
-    <td width="76%" valign="middle">
-      I like making tools for the odd little corners of real life: old code that needs translating, paper that needs a bit of structure, lab equipment that should find its way back. This is where I leave the experiments that turned into something useful.
-    </td>
-    <td width="24%" align="center" valign="middle">
-      <img src="./assets/irfan-orbit-avatar.jpg" alt="A violet glass planet wrapped in an iridescent orbital ring." width="150" />
+    <td align="center" width="1000">
+      <a href="https://github.com/irfanfarooque">
+        <img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+      </a>
+      &nbsp;
+      <a href="mailto:farooque.nediyaparambil@gmail.com">
+        <img src="https://img.shields.io/badge/GMAIL-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+      </a>
     </td>
   </tr>
 </table>
 
-## ✧ things orbiting my desk
+## Hey there! I'm Irfan ✦
 
-**[COBOLens](https://github.com/irfanfarooque/COBOLens)**  
-For making old COBOL a little less mysterious. It explains code in plain language and can use a local model, so the source stays close.
-
-**[OCR_TOOL](https://github.com/irfanfarooque/OCR_TOOL)**  
-An offline experiment in turning scanned pages into tidy, useful data.
-
-**[LabTrack](https://github.com/irfanfarooque/labtrack)**  
-A small desktop app for the shared life of lab equipment: checkouts, returns, repairs, and reports.
+<table width="100%">
+  <tr>
+    <td width="68%" valign="middle">
+      <p>
+        <strong>Software Builder &amp; Local AI Tinkerer</strong> <em>(curious by default)</em>
+      </p>
+      <p>
+        I like making tools for the odd little corners of real life: old code that needs translating, paper that needs a bit of structure, and lab equipment that should find its way back.
+      </p>
+      <p>
+        Currently, I'm building <a href="https://github.com/irfanfarooque/COBOLens"><strong>COBOLens</strong></a> (plain-language COBOL explanations with local models), <a href="https://github.com/irfanfarooque/OCR_TOOL"><strong>OCR_TOOL</strong></a> (turning scanned pages into tidy, useful data), and <a href="https://github.com/irfanfarooque/labtrack"><strong>LabTrack</strong></a> (a desktop app for lab equipment checkouts, repairs, and reports). My technical playground revolves around Python, Java, TypeScript, local AI, and small, useful software.
+      </p>
+    </td>
+    <td width="32%" align="center" valign="middle">
+      <img src="./assets/irfan-orbit-avatar.jpg" alt="A violet glass planet wrapped in an iridescent orbital ring." width="210" />
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <sub>currently wandering between local AI, document puzzles, and small useful software</sub>
+  <img src="./assets/irfan-orbit-footer.jpg" alt="" width="100%" />
 </p>
-
-<p align="center">✦ thanks for stopping by ✦</p>
