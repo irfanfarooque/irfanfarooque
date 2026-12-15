@@ -32,7 +32,7 @@
       </p>
     </td>
     <td width="32%" align="center" valign="middle">
-      <img src="./assets/irfan-orbit-avatar.jpg" alt="A violet glass planet wrapped in an iridescent orbital ring." width="210" />
+      <img src="./assets/irfan-orbit-avatar.jpg" alt="A luminous thermal-iridescent planet wrapped in a glowing orbital ring." width="210" />
     </td>
   </tr>
 </table>
